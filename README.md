@@ -1,4 +1,4 @@
-# ⚡ Modular ML Preprocessing Workbench
+# Modular ML Preprocessing Workbench
 
 A reusable, 3-stage Python preprocessing engine that turns raw CSVs or Pandas DataFrames into clean, leakage-free numeric matrices in one line of code—complete with automatic ML task detection and model routing.
 
